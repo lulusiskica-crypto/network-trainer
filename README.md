@@ -17,6 +17,14 @@ The project was inspired by my cybersecurity studies at Algebra Bernays Universi
 - Step-by-step solutions
 - Explanations of incorrect answers
 - Interactive menu and user input
+## Project Demonstration
+
+Below are screenshots of the current Network Trainer prototype, showcasing its interactive learning environment and networking exercises.
+
+![Network Trainer Screenshot 1](network_trainer_1.png)
+
+![Network Trainer Screenshot 2](network_trainer_2.png)
+
 
 ## Technologies
 
